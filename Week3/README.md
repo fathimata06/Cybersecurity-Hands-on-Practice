@@ -10,8 +10,8 @@ This folder contains my Week 3 practical exercises focused on networking fundame
 - Day 3 - Switches and Routers
 - Day 4 - DHCP and IP Configuration
 - Day 5 - Wireshark Packet Analysis
-- Day 6 - To be added
-- Day 7 - To be added
+- Day 6 - Nmap Port Scanning
+- Day 7 - Practical Assessment
 
 ## Tools Used
 - Kali Linux
